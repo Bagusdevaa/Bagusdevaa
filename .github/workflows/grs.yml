@@ -27,7 +27,7 @@ jobs:
           card: top-langs
           options: 'username=Bagusdevaa&layout=compact&langs_count=8&card_width=320&theme=algolia&hide=jupyter%20notebook,html'
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.STATS_TOKEN }}
 
       - name: Commit cards  
         run: |
